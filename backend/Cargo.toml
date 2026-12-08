@@ -1,0 +1,19 @@
+[package]
+name = "dev_tylerbravin_tabvisibility"
+description = "Show or hide server tabs per nest, with per-egg exceptions."
+authors = ["Tyler Bravin"]
+license = "MIT"
+version = "1.0.0"
+edition = { workspace = true }
+
+[dependencies]
+shared = { workspace = true }
+anyhow = { workspace = true }
+async-trait = { workspace = true }
+axum = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sqlx = { workspace = true }
+utoipa = { workspace = true }
+utoipa-axum = { workspace = true }
+uuid = { workspace = true }
